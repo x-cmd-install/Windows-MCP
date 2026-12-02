@@ -14,14 +14,14 @@ x install Windows-MCP
 
 ## 代码洞察
 
-合计: **49,175** 行代码（覆盖前 5 种语言、共 **264** 个文件）。
+合计: **49,586** 行代码（覆盖前 5 种语言、共 **264** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 48,076 | 1,607 | 8,692 | 237 |
-| Json | 1,026 | 0 | 0 | 11 |
+| Python | 48,387 | 1,648 | 8,779 | 237 |
+| Json | 1,126 | 0 | 0 | 11 |
 | Toml | 73 | 0 | 12 | 1 |
-| Markdown | 0 | 6,091 | 2,821 | 15 |
+| Markdown | 0 | 6,118 | 2,831 | 15 |
 
 ## 源代码
 
@@ -30,37 +30,37 @@ x install Windows-MCP
 
 ## 发布
 
-- **最新版本**: `v0.9.0` (2026-11-22)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v0.9.1` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 12,391 · **Fork**: 1,313 · **开放 issue**: 203 · **贡献者**: 85
+- **Star**: 12,421 · **Fork**: 1,317 · **开放 issue**: 203 · **贡献者**: 85
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 354 · **开放 PR**: 5 · **已关闭 issue**: 183 · **开放 issue**: 20 · **提交数**: 923
+- **发布数**: 21 · **已合并 PR**: 361 · **开放 PR**: 4 · **已关闭 issue**: 183 · **开放 issue**: 20 · **提交数**: 930
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 95 | 5 | 16 | 9 | 89 |
-| last60d | 2026-10-02 | 3 | 159 | 5 | 33 | 11 | 163 |
-| 90d | 2026-09-02 | 5 | 178 | 5 | 48 | 12 | 187 |
-| last180d | 2026-06-04 | 7 | 233 | 5 | 76 | 18 | 277 |
-| 360d | 2025-12-06 | 17 | 343 | 5 | 138 | 19 | 609 |
-| last720d | 2024-12-11 | 20 | 354 | 5 | 183 | 20 | 923 |
+| 30d | 2026-11-02 | 3 | 95 | 4 | 16 | 9 | 96 |
+| last60d | 2026-10-03 | 4 | 165 | 4 | 33 | 11 | 170 |
+| 90d | 2026-09-03 | 6 | 185 | 4 | 48 | 12 | 194 |
+| last180d | 2026-06-05 | 8 | 239 | 4 | 75 | 18 | 284 |
+| 360d | 2025-12-07 | 18 | 350 | 4 | 138 | 19 | 616 |
+| last720d | 2024-12-12 | 21 | 361 | 4 | 183 | 20 | 930 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [windows_mcp-0.9.0-py3-none-any.whl](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.0/windows_mcp-0.9.0-py3-none-any.whl) | 311.0 KiB | `native/win/x64` |
-| [windows_mcp-0.9.0-py3-none-any.whl.publish.attestation](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.0/windows_mcp-0.9.0-py3-none-any.whl.publish.attestation) | 9.3 KiB | `native/win/x64` |
-| [windows_mcp-0.9.0.tar.gz](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.0/windows_mcp-0.9.0.tar.gz) | 509.4 KiB | `native/win/x64` |
-| [windows_mcp-0.9.0.tar.gz.publish.attestation](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.0/windows_mcp-0.9.0.tar.gz.publish.attestation) | 9.2 KiB | `native/win/x64` |
+| [windows_mcp-0.9.1-py3-none-any.whl](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1-py3-none-any.whl) | 396.7 KiB | `native/win/x64` |
+| [windows_mcp-0.9.1-py3-none-any.whl.publish.attestation](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1-py3-none-any.whl.publish.attestation) | 9.2 KiB | `native/win/x64` |
+| [windows_mcp-0.9.1.tar.gz](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1.tar.gz) | 612.9 KiB | `native/win/x64` |
+| [windows_mcp-0.9.1.tar.gz.publish.attestation](https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1.tar.gz.publish.attestation) | 9.3 KiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ Windows-MCP 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:06:33Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:56:01Z._
