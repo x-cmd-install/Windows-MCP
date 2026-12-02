@@ -1,0 +1,115 @@
+about:
+  description: "MCP Server for Computer Use in Windows"
+  license: MIT
+  homepage: 
+  head: d887907
+  archived: false
+  latestVersion: "v0.9.1"
+  latestRelease: "v0.9.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T23:55:54Z
+timeline:
+  created: 2025-05-13
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 
+popularity:
+  star: 12421
+  watcher: 50
+  fork: 1317
+  release: 21
+  contributor: 85
+  pullRequest: 454
+  issue: 203
+language:
+  Python: 2219487
+totalBytes: 2219487
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 3
+    mergedPR: 95
+    openPR: 4
+    closedIssue: 16
+    openIssue: 9
+    commit: 96
+  last60d:
+    since: 2026-10-03
+    release: 4
+    mergedPR: 165
+    openPR: 4
+    closedIssue: 33
+    openIssue: 11
+    commit: 170
+  last90d:
+    since: 2026-09-03
+    release: 6
+    mergedPR: 185
+    openPR: 4
+    closedIssue: 48
+    openIssue: 12
+    commit: 194
+  last180d:
+    since: 2026-06-05
+    release: 8
+    mergedPR: 239
+    openPR: 4
+    closedIssue: 75
+    openIssue: 18
+    commit: 284
+  last360d:
+    since: 2025-12-07
+    release: 18
+    mergedPR: 350
+    openPR: 4
+    closedIssue: 138
+    openIssue: 19
+    commit: 616
+  last720d:
+    since: 2024-12-12
+    release: 21
+    mergedPR: 361
+    openPR: 4
+    closedIssue: 183
+    openIssue: 20
+    commit: 930
+total:
+  release: 21
+  mergedPR: 361
+  openPR: 4
+  closedIssue: 183
+  openIssue: 20
+  commit: 930
+---
+path: /home/runner/.x-repo/github.com/CursorTouch/Windows-MCP
+collectedAt: 2026-12-02T23:55:56Z
+loc:
+  Python:
+    code: 48387
+    comments: 1648
+    blanks: 8779
+    files: 237
+  Json:
+    code: 1126
+    comments: 0
+    blanks: 0
+    files: 11
+  Toml:
+    code: 73
+    comments: 0
+    blanks: 12
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6118
+    blanks: 2831
+    files: 15
+total:
+  code: 52195
+  comments: 7797
+  blanks: 11683
+  files: 264
+---
+
+---
