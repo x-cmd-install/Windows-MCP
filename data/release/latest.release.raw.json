@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 406222,
       "digest": "sha256:2decd3274276211490c52042ec59b2bd35dd3bc9b43416dff304502df92b4d29",
-      "download_count": 121,
+      "download_count": 186,
       "created_at": "2026-12-02T13:26:50Z",
       "updated_at": "2026-12-02T13:26:50Z",
       "browser_download_url": "https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9412,
       "digest": "sha256:4bad04458a2397b8e2cb0459c42ebc0b83535bf35c9d5a3473ae19f2a32fa8e3",
-      "download_count": 8,
+      "download_count": 19,
       "created_at": "2026-12-02T13:26:50Z",
       "updated_at": "2026-12-02T13:26:50Z",
       "browser_download_url": "https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1-py3-none-any.whl.publish.attestation"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 627645,
       "digest": "sha256:7859442370992451f28dd2d1af487eed5303210de63c6f552e289d9eb99cd0bc",
-      "download_count": 60,
+      "download_count": 80,
       "created_at": "2026-12-02T13:26:50Z",
       "updated_at": "2026-12-02T13:26:50Z",
       "browser_download_url": "https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9553,
       "digest": "sha256:d3a74d1ab120fe5972eb997878402fc3a8fc50021258376f4e39a52fb2e8d909",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-02T13:26:50Z",
       "updated_at": "2026-12-02T13:26:50Z",
       "browser_download_url": "https://github.com/CursorTouch/Windows-MCP/releases/download/v0.9.1/windows_mcp-0.9.1.tar.gz.publish.attestation"
