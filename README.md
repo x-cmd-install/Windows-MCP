@@ -36,22 +36,22 @@ Total: **50,503** lines of code across **266** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,040 · **Forks**: 1,393 · **Open issues**: 217 · **Contributors**: 96
+- **Stars**: 13,070 · **Forks**: 1,397 · **Open issues**: 218 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 383 · **Open PRs**: 37 · **Closed issues**: 191 · **Open issues**: 26 · **Commits**: 953
+- **Releases**: 21 · **Merged PRs**: 383 · **Open PRs**: 37 · **Closed issues**: 191 · **Open issues**: 27 · **Commits**: 953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 54 | 35 | 10 | 15 | 60 |
-| last60d | 2026-10-19 | 3 | 166 | 37 | 31 | 18 | 173 |
-| 90d | 2026-09-19 | 6 | 204 | 37 | 48 | 18 | 216 |
-| last180d | 2026-06-21 | 7 | 249 | 37 | 82 | 24 | 294 |
-| 360d | 2025-12-23 | 17 | 372 | 37 | 145 | 25 | 627 |
-| last720d | 2024-12-28 | 21 | 383 | 37 | 191 | 26 | 953 |
+| 30d | 2026-11-19 | 2 | 54 | 35 | 10 | 16 | 60 |
+| last60d | 2026-10-20 | 3 | 166 | 37 | 31 | 19 | 173 |
+| 90d | 2026-09-20 | 6 | 204 | 37 | 48 | 19 | 216 |
+| last180d | 2026-06-22 | 7 | 249 | 37 | 82 | 25 | 294 |
+| 360d | 2025-12-24 | 17 | 372 | 37 | 145 | 26 | 627 |
+| last720d | 2024-12-29 | 21 | 383 | 37 | 191 | 27 | 953 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for Windows-MCP lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:18Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:39:08Z._
