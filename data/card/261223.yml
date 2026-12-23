@@ -1,0 +1,115 @@
+about:
+  description: "MCP Server for Computer Use in Windows"
+  license: MIT
+  homepage: 
+  head: 3c930f5
+  archived: false
+  latestVersion: "v0.9.1"
+  latestRelease: "v0.9.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-23T06:21:50Z
+timeline:
+  created: 2025-05-13
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 
+popularity:
+  star: 13160
+  watcher: 55
+  fork: 1410
+  release: 21
+  contributor: 107
+  pullRequest: 558
+  issue: 218
+language:
+  Python: 2502711
+totalBytes: 2502711
+recent:
+  last30d:
+    since: 2026-11-23
+    release: 1
+    mergedPR: 91
+    openPR: 31
+    closedIssue: 14
+    openIssue: 10
+    commit: 93
+  last60d:
+    since: 2026-10-24
+    release: 3
+    mergedPR: 198
+    openPR: 32
+    closedIssue: 33
+    openIssue: 11
+    commit: 200
+  last90d:
+    since: 2026-09-24
+    release: 6
+    mergedPR: 248
+    openPR: 32
+    closedIssue: 55
+    openIssue: 12
+    commit: 254
+  last180d:
+    since: 2026-06-26
+    release: 7
+    mergedPR: 294
+    openPR: 32
+    closedIssue: 89
+    openIssue: 18
+    commit: 339
+  last360d:
+    since: 2025-12-28
+    release: 17
+    mergedPR: 418
+    openPR: 32
+    closedIssue: 152
+    openIssue: 19
+    commit: 673
+  last720d:
+    since: 2025-01-02
+    release: 21
+    mergedPR: 429
+    openPR: 32
+    closedIssue: 198
+    openIssue: 20
+    commit: 999
+total:
+  release: 21
+  mergedPR: 429
+  openPR: 32
+  closedIssue: 198
+  openIssue: 20
+  commit: 999
+---
+path: /home/runner/.x-repo/github.com/CursorTouch/Windows-MCP
+collectedAt: 2026-12-23T06:21:53Z
+loc:
+  Python:
+    code: 54713
+    comments: 1909
+    blanks: 10187
+    files: 264
+  Json:
+    code: 1126
+    comments: 0
+    blanks: 0
+    files: 11
+  Toml:
+    code: 73
+    comments: 0
+    blanks: 12
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6131
+    blanks: 2839
+    files: 15
+total:
+  code: 58521
+  comments: 8071
+  blanks: 13099
+  files: 291
+---
+
+---
