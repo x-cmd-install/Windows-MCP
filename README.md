@@ -14,14 +14,14 @@ x install Windows-MCP
 
 ## Code insight
 
-Total: **67,210** lines of code across **334** files in the top 5 languages.
+Total: **69,738** lines of code across **342** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 66,003 | 2,222 | 12,546 | 296 |
+| Python | 68,531 | 2,278 | 13,018 | 304 |
 | Json | 1,126 | 0 | 0 | 11 |
 | Toml | 81 | 2 | 12 | 1 |
-| Markdown | 0 | 7,626 | 3,589 | 26 |
+| Markdown | 0 | 7,641 | 3,593 | 26 |
 
 ## Source
 
@@ -31,27 +31,27 @@ Total: **67,210** lines of code across **334** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.1` (2026-12-02)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 13,315 · **Forks**: 1,426 · **Open issues**: 223 · **Contributors**: 117
+- **Stars**: 13,346 · **Forks**: 1,433 · **Open issues**: 226 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 519 · **Open PRs**: 19 · **Closed issues**: 201 · **Open issues**: 22 · **Commits**: 1089
+- **Releases**: 21 · **Merged PRs**: 532 · **Open PRs**: 16 · **Closed issues**: 204 · **Open issues**: 22 · **Commits**: 1102
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 165 | 18 | 17 | 8 | 156 |
-| last60d | 2026-10-30 | 3 | 276 | 19 | 34 | 13 | 263 |
-| 90d | 2026-09-30 | 5 | 328 | 19 | 57 | 14 | 330 |
-| last180d | 2026-07-02 | 7 | 383 | 19 | 91 | 19 | 422 |
-| 360d | 2026-01-03 | 17 | 508 | 19 | 155 | 21 | 762 |
-| last720d | 2025-01-08 | 21 | 519 | 19 | 201 | 22 | 1089 |
+| 30d | 2026-11-30 | 1 | 176 | 15 | 18 | 8 | 169 |
+| last60d | 2026-10-31 | 3 | 282 | 16 | 37 | 13 | 276 |
+| 90d | 2026-10-01 | 4 | 340 | 16 | 54 | 14 | 343 |
+| last180d | 2026-07-03 | 7 | 396 | 16 | 94 | 19 | 435 |
+| 360d | 2026-01-04 | 17 | 521 | 16 | 158 | 21 | 775 |
+| last720d | 2025-01-09 | 21 | 532 | 16 | 204 | 22 | 1102 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for Windows-MCP lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:29:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:54:49Z._
